@@ -1,0 +1,1 @@
+- [x] PR revisado y sin secretos
